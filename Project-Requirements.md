@@ -29,7 +29,7 @@ These define _what_ the system must do.
 - **Authenticated User (Shopper):** Can manage their profile, view products, and perform shopping-related actions.
 - **Unauthenticated User (Guest_Shopper):** Can only browse/view products.
 
-**API Documentation** 📄
+**API Documentation**
 
 - The system must have auto-generated, interactive API documentation using **Swagger/OpenAPI**.
 - This documentation must be hosted and publicly accessible for frontend developers.
@@ -45,7 +45,7 @@ These define _how_ the system should operate.
 - **Authentication Mechanism:** JWT
 - **Testing Framework:** Pytest
 
-**Performance** ⚡
+**Performance**
 
 - **Database Optimization:** The database schema must be designed for high performance, utilizing **indexing** on frequently queried columns (e.g., product price, category foreign key).
 
@@ -54,11 +54,11 @@ These define _how_ the system should operate.
 - The codebase must be clean, well-documented, and easily maintainable.
 - The project repository must have a logical and well-organized structure.
 
-**Security** 🛡️
+**Security**
 
 - User authentication must be implemented securely, following best practices for JWT handling (e.g., token expiration, secure storage).
 
-**DevOps & CI/CD** 🚀
+**DevOps & CI/CD**
 
 - **Version Control:** Git must be used, with a commit message convention (e.g., `feat:`, `fix:`, `docs:`).
 - **Environments:** The project must support three distinct environments: **testing**, **staging**, and **production**.
