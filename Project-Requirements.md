@@ -1,4 +1,4 @@
-# 1. Project Requirements
+# Project Requirements
 
 This section outlines the functional and non-functional requirements for the e-commerce product catalog backend system.
 
@@ -6,28 +6,28 @@ This section outlines the functional and non-functional requirements for the e-c
 
 These define _what_ the system must do.
 
-**Product & Category Management** 🛍️
+**Product & Category Management**
 
 - **Admin Role:** Admins must have full **CRUD** (Create, Read, Update, Delete) capabilities for products and categories.
 
-**User Management & Authentication** 🔒
+**User Management & Authentication**
 
 - **User Accounts:** The system must support user registration and login.
 - **JWT Authentication:** All protected API endpoints must be secured using JSON Web Tokens (JWT).
 - **Profile Management:** Authenticated users must be able to view and update their own profile information.
 
-**Product Discovery** 🔍
+**Product Discovery**
 
 - **Filtering:** Users must be able to filter the product list by **category**.
-- **Sorting:** Users must be able to sort products by **price** (required). The system should also be designed to allow sorting by **name** and **date added**.
+- **Sorting:** Users must be able to sort products by **price**. The system should also be designed to allow sorting by **name** and **date added**.
 - **Pagination:** API endpoints that return a list of products must paginate the results to handle large datasets efficiently.
 - **Search:** The system should include a basic search functionality to find products by **name**.
 
-**User Roles & Permissions** 👥
+**User Roles & Permissions**
 
 - **Admin:** Full control over product and category data.
-- **Authenticated User (Shopper):** Can manage their profile, view products, and perform shopping-related actions (details to be defined).
-- **Unauthenticated User (Guest):** Can only browse/view products.
+- **Authenticated User (Shopper):** Can manage their profile, view products, and perform shopping-related actions.
+- **Unauthenticated User (Guest_Shopper):** Can only browse/view products.
 
 **API Documentation** 📄
 
@@ -38,7 +38,7 @@ These define _what_ the system must do.
 
 These define _how_ the system should operate.
 
-**Technology Stack** 💻
+**Technology Stack**
 
 - **Backend Framework:** Django
 - **Database:** PostgreSQL
@@ -49,7 +49,7 @@ These define _how_ the system should operate.
 
 - **Database Optimization:** The database schema must be designed for high performance, utilizing **indexing** on frequently queried columns (e.g., product price, category foreign key).
 
-**Code Quality & Maintainability** ✨
+**Code Quality & Maintainability**
 
 - The codebase must be clean, well-documented, and easily maintainable.
 - The project repository must have a logical and well-organized structure.
