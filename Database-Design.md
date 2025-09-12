@@ -103,7 +103,3 @@ To ensure fast query performance for filtering, sorting, and searching, the foll
   - **`products.price`**: An index on this column is essential for efficient sorting by price.
   - **`products.name`**: To support the "search by name" feature, an index on the `name` column will significantly improve the performance of `LIKE` or full-text search queries.
   - **`categories.name`**: The `UNIQUE` constraint on this column will automatically create an index, ensuring fast lookups by category name.
-
-````
-
----
