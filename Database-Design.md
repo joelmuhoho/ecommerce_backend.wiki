@@ -1,4 +1,4 @@
-# 2. Database Design
+# Database Design
 
 ### Entities and Relationships
 
