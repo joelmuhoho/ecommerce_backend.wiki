@@ -59,7 +59,7 @@ The following SQL `CREATE TABLE` statements represent the proposed database sche
 ```sql
 -- Represents users, leveraging Django's built-in auth model.
 -- This is a simplified representation.
-CREATE TABLE users (
+CREATE TABLE user (
     id SERIAL PRIMARY KEY,
     username VARCHAR(150) NOT NULL UNIQUE,
     email VARCHAR(254) NOT NULL UNIQUE,
@@ -70,7 +70,7 @@ CREATE TABLE users (
 );
 
 -- Represents product categories
-CREATE TABLE categories (
+CREATE TABLE category (
     id SERIAL PRIMARY KEY,
     name VARCHAR(255) NOT NULL UNIQUE,
     description TEXT,
@@ -79,7 +79,7 @@ CREATE TABLE categories (
 );
 
 -- Represents products
-CREATE TABLE products (
+CREATE TABLE product (
     id SERIAL PRIMARY KEY,
     name VARCHAR(255) NOT NULL,
     description TEXT,
