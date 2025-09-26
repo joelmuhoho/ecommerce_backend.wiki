@@ -99,7 +99,7 @@ CREATE TABLE product (
 
 To ensure fast query performance for filtering, sorting, and searching, the following indexes will be created:
 
-  - **`products.category_id`**: An index will be created on this foreign key. This is critical for speeding up filtering products by category. Django automatically creates this index for `ForeignKey` fields.
-  - **`products.price`**: An index on this column is essential for efficient sorting by price.
-  - **`products.name`**: To support the "search by name" feature, an index on the `name` column will significantly improve the performance of `LIKE` or full-text search queries.
-  - **`categories.name`**: The `UNIQUE` constraint on this column will automatically create an index, ensuring fast lookups by category name.
+  - **`product.category_id`**: An index will be created on this foreign key. This is critical for speeding up filtering products by category. Django automatically creates this index for `ForeignKey` fields.
+  - **`product.price`**: An index on this column is essential for efficient sorting by price. One will be created
+  - **`product.name`**: To support the "search by name" feature, an index on the `name` column will significantly improve the performance of `LIKE` or full-text search queries. One will be created.
+  - **`category.name`**: The `UNIQUE` constraint on this column will automatically create an index, ensuring fast lookups by category name.
