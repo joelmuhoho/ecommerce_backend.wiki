@@ -2,7 +2,7 @@
 
 ### Product & Category Management (Admin)
 
-- [ ] **As an** Administrator, **I want to** create a new product with a name, description, price, and stock quantity, **so that** I can add new items to the catalog.
+- **As an** Administrator, **I want to** create a new product with a name, description, price, and stock quantity, **so that** I can add new items to the catalog.
 - **As an** Administrator, **I want to** view a list of all existing products, **so that** I can have an overview of the entire catalog.
 - **As an** Administrator, **I want to** update the details of an existing product, **so that** I can correct errors or change product information.
 - **As an** Administrator, **I want to** delete a product from the catalog, **so that** I can remove discontinued or unavailable items.
